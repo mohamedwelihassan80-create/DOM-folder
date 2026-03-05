@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        margin: 15px;
+        font-size: 16px;
+    }
+    .dark{
+        background-color: black;
+        color:white;
+    }
+</style>
+<body>
+
+     <div>
+        <h1 id="heading">will learn about the DOM</h1>
+        <p>I have learnt about the DOM-elements</p>
+     </div>
+    
+     <div>
+
+        <button onclick="document.body.classList.toggle('dark')">Change Toggle</button>
+     </div>
+     <script>
+        let h1Element = document.getElementById("heading");
+        h1Element.style.color = 'blue';
+        let pElement = document.getElementsByTagName('p');
+        for (let pElement of pElements){
+            pElement.style.color ='purple' 
+        }
+        let pElementsInDivs = document.querySelector('div p')
+        for (let element of pElementsInDivs){
+            element.style.fontweight = 'bold'
+        }
+
+        let specialP = document.querySelectorAll('div>p')
+        specialP.style.textdecoration = 'underline';
+     </script>
+               
+
+         
+
+     
+
+        
+        
+
+
+
+
+
+
+    
+</body>
+</html>
